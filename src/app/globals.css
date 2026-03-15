@@ -1,19 +1,106 @@
 @import "tailwindcss";
 
+/* ─── Layer 1: Raw palette primitives ──────────────────────────────────────── */
 :root {
-  --background: #050505;
-  --foreground: #ededed;
+  --background: #F7F7F6;
+  --foreground: #17181B;
+
+  --hhd-neutral-0:   #FFFFFF;
+  --hhd-neutral-50:  #F7F7F6;
+  --hhd-neutral-100: #EFEFED;
+  --hhd-neutral-300: #DADAD7;
+  --hhd-neutral-700: #3A3A39;
+  --hhd-neutral-900: #17181B;
+  --hhd-cool:        #D7EBEC;
+  --hhd-warm:        #F6DEC7;
 }
 
+/* ─── Layer 2: Semantic tokens ─────────────────────────────────────────────── */
+:root {
+  --color-bg-page:        var(--hhd-neutral-50);
+  --color-bg-card:        var(--hhd-neutral-0);
+  --color-bg-subtle:      var(--hhd-neutral-100);
+  --color-text-primary:   var(--hhd-neutral-900);
+  --color-text-secondary: var(--hhd-neutral-700);
+  --color-border-subtle:  var(--hhd-neutral-300);
+  --color-cta-bg:         var(--hhd-neutral-900);
+  --color-cta-text:       var(--hhd-neutral-0);
+  --color-accent-cool:    var(--hhd-cool);
+  --color-accent-warm:    var(--hhd-warm);
+}
+
+/* ─── Tailwind v4: register tokens ────────────────────────────────────────── */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-hhd-neutral-0:   var(--hhd-neutral-0);
+  --color-hhd-neutral-50:  var(--hhd-neutral-50);
+  --color-hhd-neutral-100: var(--hhd-neutral-100);
+  --color-hhd-neutral-300: var(--hhd-neutral-300);
+  --color-hhd-neutral-700: var(--hhd-neutral-700);
+  --color-hhd-neutral-900: var(--hhd-neutral-900);
+  --color-hhd-cool:        var(--hhd-cool);
+  --color-hhd-warm:        var(--hhd-warm);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* ─── Typography scale ─────────────────────────────────────────────────────── */
+@layer utilities {
+  .type-display {
+    font-size: clamp(52px, 7vw, 80px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.0;
+  }
+  .type-h2 {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .type-h3 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.15;
+  }
+  .type-body-lg {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .type-body {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+  }
+  .type-small {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.55;
+  }
+  .type-caption {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .type-label {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
 }

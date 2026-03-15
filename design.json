@@ -1,0 +1,304 @@
+{
+  "design_philosophy": {
+    "name": "Calm Premium Real-Estate Editorial",
+    "principles": [
+      "Soft minimalism with generous whitespace and low visual noise",
+      "Premium-but-approachable tone through restrained contrast and rounded geometry",
+      "Large, confident headlines balanced by compact utility text",
+      "Atmospheric surfaces using warm-cool gradients instead of loud saturation",
+      "Functional hierarchy first: navigation, hero value proposition, search, trust blocks, footer"
+    ],
+    "experience_goals": [
+      "Feel trustworthy, modern, and polished",
+      "Guide users from discovery to action with minimal friction",
+      "Support long-scroll storytelling without visual fatigue"
+    ],
+    "aesthetic_keywords": [
+      "airy",
+      "editorial",
+      "refined",
+      "rounded",
+      "quiet-luxury",
+      "utility-first"
+    ]
+  },
+  "layout_system": {
+    "container": {
+      "max_width": "1200-1280px",
+      "outer_gutter": "24px mobile, 40-56px desktop",
+      "shell_pattern": "Inset page shell on tinted background with large rounded corners"
+    },
+    "grid": {
+      "default": "12-column desktop",
+      "tablet": "8-column",
+      "mobile": "4-column",
+      "content_behavior": "Sections alternate between full-width feature rows and constrained content blocks"
+    },
+    "breakpoints": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px"
+    },
+    "section_spacing": {
+      "hero_to_next": "72-96px",
+      "standard_section_gap": "80-120px desktop, 56-72px mobile",
+      "intra_section_gap": "24-40px"
+    },
+    "vertical_rhythm": {
+      "base_unit": 8,
+      "dominant_steps": [16, 24, 32, 48, 64, 96],
+      "rule": "Use larger jumps between major narrative blocks, tighter spacing inside component groups"
+    },
+    "column_layouts": {
+      "hero": "Two-column split: copy/search left, image right",
+      "feature_story": "Two-column text-media modules",
+      "logo_grid": "4 columns desktop, 2 columns tablet/mobile",
+      "footer": "3-column utility footer with oversized background wordmark"
+    }
+  },
+  "spacing_system": {
+    "scale": {
+      "type": "8px modular with occasional 4px micro-adjustments",
+      "steps": [4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96, 120]
+    },
+    "padding_rules": {
+      "page_shell": "24-28px",
+      "nav_bar": "16-20px vertical, 24-32px horizontal",
+      "hero_card": "40-48px",
+      "cards": "20-28px",
+      "buttons": "12-16px vertical, 20-28px horizontal",
+      "inputs": "12-14px vertical, 16-20px horizontal"
+    },
+    "margin_rules": {
+      "heading_to_body": "16-24px",
+      "body_to_cta": "24-32px",
+      "component_stack": "16-24px",
+      "section_stack": "64-96px"
+    },
+    "container_spacing": {
+      "left_right_balance": "Symmetrical gutters",
+      "safe_content_width": "Text columns kept near readable measure"
+    }
+  },
+  "typography_system": {
+    "font_character": {
+      "primary_style": "Modern neo-grotesk sans",
+      "fallback_stack": "Inter, Helvetica Neue, Arial, sans-serif",
+      "tone": "Clean geometric forms with high legibility"
+    },
+    "heading_hierarchy": {
+      "display": {
+        "size": "64-80px",
+        "weight": 600,
+        "line_height": "0.95-1.05",
+        "tracking": "-0.02em"
+      },
+      "h1": {
+        "size": "48-64px",
+        "weight": 600,
+        "line_height": "1.0-1.1",
+        "tracking": "-0.015em"
+      },
+      "h2": {
+        "size": "40-52px",
+        "weight": 600,
+        "line_height": "1.05-1.15"
+      },
+      "h3": {
+        "size": "28-36px",
+        "weight": 600,
+        "line_height": "1.15"
+      }
+    },
+    "body_text": {
+      "large": {
+        "size": "20-24px",
+        "weight": 400,
+        "line_height": "1.45-1.6"
+      },
+      "default": {
+        "size": "16-18px",
+        "weight": 400,
+        "line_height": "1.55-1.75"
+      },
+      "small": {
+        "size": "14px",
+        "weight": 400,
+        "line_height": "1.5-1.65"
+      }
+    },
+    "utility_and_button_text": {
+      "nav": {
+        "size": "14-16px",
+        "weight": 500
+      },
+      "button": {
+        "size": "14-16px",
+        "weight": 500,
+        "letter_spacing": "0 to 0.01em"
+      },
+      "label": {
+        "size": "12-13px",
+        "weight": 500,
+        "uppercase": false
+      }
+    }
+  },
+  "color_system": {
+    "roles": {
+      "app_background": "Very light warm gray",
+      "surface_primary": "White/off-white",
+      "surface_tint": "Pastel cool-warm gradients",
+      "text_primary": "Near-black charcoal",
+      "text_secondary": "Muted slate gray",
+      "border_subtle": "Low-contrast neutral gray",
+      "cta_primary": "Dark neutral (near-black)",
+      "cta_primary_text": "White",
+      "cta_secondary": "Light surface with subtle border",
+      "footer_surface": "Deep charcoal/black",
+      "footer_text": "High-contrast neutral light"
+    },
+    "palette_reference": {
+      "neutral_0": "#FFFFFF",
+      "neutral_50": "#F7F7F6",
+      "neutral_100": "#EFEFED",
+      "neutral_300": "#DADAD7",
+      "neutral_700": "#3A3A39",
+      "neutral_900": "#17181B",
+      "accent_cool": "#D7EBEC",
+      "accent_warm": "#F6DEC7"
+    },
+    "gradient_usage": {
+      "hero_surface": "Horizontal cool-to-warm pastel blend",
+      "intensity": "Low saturation, low contrast",
+      "purpose": "Create atmosphere without reducing readability"
+    },
+    "dark_mode": {
+      "implied_strategy": "Not primary; dark is used selectively for footer and primary CTA",
+      "guideline": "Maintain predominantly light UI with anchored dark utility zones"
+    }
+  },
+  "border_and_radius_system": {
+    "radius_scale": {
+      "sm": "10-12px",
+      "md": "16-20px",
+      "lg": "24-28px",
+      "xl": "32-36px"
+    },
+    "usage": {
+      "page_shell": "xl",
+      "hero_panel": "lg",
+      "cards_and_logo_tiles": "md",
+      "inputs": "pill or lg",
+      "buttons": "pill or md",
+      "footer_container": "lg"
+    },
+    "border_style": {
+      "width": "1px",
+      "color": "Neutral low-contrast",
+      "contrast_rule": "Borders define shape more than hierarchy"
+    }
+  },
+  "component_system": {
+    "navigation_bar": {
+      "structure": "Logo left, links center, auth/actions right",
+      "behavior": "Compact, quiet, utility-focused",
+      "surface": "White with subtle radius and minimal border"
+    },
+    "hero_section": {
+      "structure": "Two-column content-media composition",
+      "content_rules": [
+        "Short eyebrow label",
+        "Large statement headline",
+        "One supporting paragraph",
+        "Primary utility control (search)"
+      ],
+      "visual_rules": [
+        "Rounded media clipping",
+        "Gradient or soft-tinted backdrop",
+        "Strong text contrast"
+      ]
+    },
+    "search_input": {
+      "shape": "Pill field with embedded dark action button",
+      "layout": "Input grows, action stays fixed",
+      "priority": "Placed directly after hero copy"
+    },
+    "property_card": {
+      "pattern": "Image-led card with compact metadata and action affordance",
+      "spacing": "Tight internal rhythm, consistent thumbnail ratio"
+    },
+    "logo_grid": {
+      "structure": "Uniform tile grid of partner logos",
+      "tile_style": "Light cards with subtle border and centered logos",
+      "purpose": "Trust proof and brand ecosystem"
+    },
+    "footer_layout": {
+      "structure": "Brand column + two link columns",
+      "surface": "Dark rounded container",
+      "motif": "Large low-opacity background wordmark"
+    },
+    "call_to_action_buttons": {
+      "primary": "Dark filled, high contrast, rounded",
+      "secondary": "Light outlined or neutral filled",
+      "sizing": "Comfortable touch target with concise label"
+    }
+  },
+  "shadow_and_depth_system": {
+    "elevation_model": {
+      "general": "Very restrained depth",
+      "surfaces": "Subtle ambient shadow on major containers",
+      "cards": "Minimal or no shadow; rely on border and contrast",
+      "interactive": "Slight elevation increase on hover/focus"
+    },
+    "shadow_tokens": {
+      "level_0": "none",
+      "level_1": "0 1px 3px rgba(0,0,0,0.06)",
+      "level_2": "0 8px 24px rgba(0,0,0,0.08)",
+      "level_3": "0 20px 50px rgba(0,0,0,0.10)"
+    }
+  },
+  "design_motion_principles": {
+    "motion_character": "Calm, deliberate, confidence-building",
+    "durations": {
+      "fast": "120-180ms",
+      "standard": "220-280ms",
+      "slow": "320-420ms"
+    },
+    "easing": {
+      "default": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "exit": "ease-in"
+    },
+    "interaction_patterns": [
+      "Hover: slight lift + subtle shadow gain",
+      "Buttons: gentle background darken/lighten",
+      "Section reveal: short fade-up on scroll",
+      "Avoid bouncy or playful motion"
+    ],
+    "accessibility_rules": [
+      "Respect reduced-motion preferences",
+      "Do not encode critical information in motion alone"
+    ]
+  },
+  "visual_style_rules": {
+    "consistency_rules": [
+      "Always pair large headlines with generous negative space",
+      "Use rounded geometry consistently across shells, cards, inputs, and media",
+      "Favor neutral text colors and reserve strong contrast for key actions",
+      "Keep gradients soft and atmospheric, never neon or high-noise",
+      "Limit decorative elements; prioritize hierarchy and readability",
+      "Use trust blocks (logos, stats, partner marks) as structured separators"
+    ],
+    "composition_rules": [
+      "Alternate dense information rows with breathing-space sections",
+      "Maintain readable line length for long-form copy",
+      "Anchor each major section with one dominant focal element"
+    ],
+    "implementation_guidance": {
+      "tokenization": "Map colors, spacing, radius, and typography into design tokens before component implementation",
+      "scalability": "Compose pages from reusable section primitives (hero, media-text split, trust grid, CTA band, footer)",
+      "quality_bar": "If a new component increases visual noise, simplify before shipping"
+    }
+  }
+}

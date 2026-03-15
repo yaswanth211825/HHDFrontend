@@ -30,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen bg-[#050505] text-white selection:bg-yellow-500/30`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen bg-[#F7F7F6] text-[#17181B] selection:bg-yellow-500/30`}
       >
         <SmoothScrollProvider>
           <TopUtilityBar />
