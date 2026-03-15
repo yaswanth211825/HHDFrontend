@@ -73,7 +73,7 @@ function HeroSection() {
             <h1 className="text-5xl md:text-6xl lg:text-[72px] font-bold tracking-tight leading-[1.0] text-[#17181B] mb-6">
               Build Your
               <br />
-              Dream Home —
+              Dream Home -
               <br />
               <span className="text-[#8B6E52]">Engineered to</span>
               <br />
@@ -83,9 +83,7 @@ function HeroSection() {
 
           <FadeUp delay={0.25}>
             <p className="text-lg text-[#3A3A39] mb-10 leading-relaxed max-w-md">
-              From land acquisition to final handover — construction management,
-              architect-certified premium materials, and AI design tools in one
-              intelligent platform.
+              A certified civil engineer with 12+ years of experience delivering reliable residential and commercial construction with uncompromising quality.
             </p>
           </FadeUp>
 
@@ -110,9 +108,9 @@ function HeroSection() {
           <FadeUp delay={0.42}>
             <div className="flex flex-wrap items-center gap-6 mt-12 pt-8 border-t border-[#DADAD7]">
               {[
-                { v: "500+", l: "Homes Delivered" },
+                { v: "xxx+", l: "Homes Delivered" },
                 { v: "12+", l: "Years Experience" },
-                { v: "98%", l: "Client Satisfaction" },
+                { v: "100%", l: "Client Satisfaction" },
               ].map((s) => (
                 <div key={s.l}>
                   <p className="text-2xl font-bold text-[#17181B]">{s.v}</p>
@@ -133,9 +131,8 @@ function ServicesSection() {
   const features = [
     "Land acquisition & site evaluation",
     "Architectural drawings & approvals",
-    "Transparent fixed-price construction",
+    "Transparent pricing in construction",
     "Interior design & finishing",
-    "12-month post-handover warranty",
   ];
 
   return (
@@ -278,8 +275,8 @@ function MarketplaceSection() {
 
           <FadeUp delay={0.22}>
             <p className="text-lg text-[#3A3A39] mb-8 leading-relaxed max-w-md">
-              The exact imported and premium materials we use in our turnkey
-              projects — now available directly to architects, builders, and
+              Imported and premium materials we use in our 
+              projects - now available directly to architects, builders, and
               homeowners.
             </p>
           </FadeUp>

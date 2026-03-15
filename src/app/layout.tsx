@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Happy Home Developers",
-  description: "Build your dream home in India - from anywhere. Architecture, Construction, and Materials.",
+  description: "Build your dream home in India  from anywhere. Architecture, Construction, and Materials.",
 };
 
 export default function RootLayout({
